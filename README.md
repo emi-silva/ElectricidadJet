@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Electricidad Jet
 
-## Getting Started
+Sitio web corporativo de **Electricidad Jet**, empresa rosarina dedicada a la venta de materiales eléctricos para hogar, industria, construcción y energía renovable.
 
-First, run the development server:
+## Tecnologías utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 16** — Framework de React con renderizado estático y enrutamiento por App Router
+- **React 19** — Biblioteca de interfaz de usuario
+- **TypeScript** — Tipado estático
+- **Tailwind CSS 4** — Framework de estilos utilitario
+- **ESLint** — Linter con configuración de Next.js
+
+## Estructura del proyecto
+
+```
+/
+├── public/
+│   ├── brands/             # Logos de marcas distribuidas (24 marcas)
+│   ├── logo.png            # Logo de la empresa
+│   ├── product-default.jpg # Imagen genérica de productos
+│   ├── aplique-24w.jpg     # Imagen de aplique LED
+│   └── aplique-embutir.jpg # Imagen de aplique empotrable
+│
+├── src/
+│   ├── app/
+│   │   ├── globals.css     # Estilos globales + temas Tailwind
+│   │   ├── layout.tsx      # Layout raíz con metadatos SEO
+│   │   └── page.tsx        # Página principal (single-page)
+│   │
+│   └── components/
+│       ├── Header.tsx      # Barra de navegación superior
+│       ├── Hero.tsx        # Sección de bienvenida (hero)
+│       ├── Brands.tsx      # Carrusel infinito de marcas
+│       ├── Products.tsx    # Grid de productos con buscador
+│       ├── About.tsx       # Sección "Sobre nosotros"
+│       ├── Team.tsx        # Contacto + formulario de mensaje
+│       └── Footer.tsx      # Pie de página
+│
+├── next.config.ts
+├── tailwind.config.*
+├── tsconfig.json
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Formato de la página
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Single-page** con navegación por anclas: Inicio → Marcas → Productos → Contacto
+- **Barra de navegación**: enlaces tipo botón naranja con hover azul oscuro
+- **Hero**: fondo degradado oscuro con CTA a productos y contacto
+- **Marcas**: carrusel de logos con desplazamiento infinito (animación CSS)
+- **Productos**: grilla responsive de 4 columnas con buscador en tiempo real
+- **Sobre nosotros**: descripción de la empresa con enlace a WhatsApp
+- **Contacto**: tarjeta del vendedor + formulario de mensaje por correo
+- **Footer**: logo, redes sociales, contacto, horarios y enlaces legales
+- **Paleta de colores**: naranja (`#e75810`) como color principal, azul oscuro (`#0F172B`) como secundario
+- **Responsive**: adaptado a dispositivos móviles, tablets y escritorio
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts disponibles
 
-## Learn More
+```bash
+npm run dev    # Inicia el servidor de desarrollo (Turbopack)
+npm run build  # Compila para producción
+npm run start  # Inicia el servidor de producción
+npm run lint   # Ejecuta ESLint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Contacto
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **WhatsApp**: [3417121226](https://wa.me/543417121226)
+- **Email**: ventas@electricidadjet.com.ar
+- **Ubicación**: Rosario, Santa Fe, Argentina
